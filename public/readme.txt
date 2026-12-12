@@ -3,7 +3,7 @@ Contributors: palasthotel, janaeggebrecht, edwardbock
 Donate link: https://palasthotel.de/
 Tags: post, relation, related, rest, gutenberg
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
 Stable tag: 2.0.0
 License: GPL-3.0-or-later
