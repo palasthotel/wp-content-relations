@@ -8,6 +8,13 @@ on the file is maintained by
 The plugin's user-facing history lives in `public/readme.txt`, which is what shows on the
 wordpress.org plugin page.
 
+## [2.0.1](https://github.com/palasthotel/wp-content-relations/compare/v2.0.0...v2.0.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** override vulnerable transitive build dependencies ([de07d83](https://github.com/palasthotel/wp-content-relations/commit/de07d83b6c149703d878c6dd9a4f0b952ddda833))
+
 ## [2.0.0](https://github.com/palasthotel/wp-content-relations/compare/v1.1.1...v2.0.0) (2026-11-16)
 
 
